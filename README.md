@@ -1,4 +1,4 @@
-## 📽️ Chat with YouTube Videos 
+##   Chat with YouTube Videos 
 
 ### 🎓 FREE Step-by-Step Tutorial 
 
