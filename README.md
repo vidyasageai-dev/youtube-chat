@@ -1,9 +1,6 @@
 ## 📽️ Chat with YouTube Videos 
 
 ### 🎓 FREE Step-by-Step Tutorial 
-**👉 [Click here to follow our complete step-by-step tutorial](https://www.theunwindai.com/p/build-an-llm-app-with-rag-to-chat-with-youtube-videos) and learn how to build this from scratch with detailed code walkthroughs, explanations, and best practices.**
-
-LLM app with RAG to chat with YouTube Videos with DeepSeek's deepseek-chat, mem0/embedchain as memory and the youtube-transcript-api. The app uses Retrieval Augmented Generation (RAG) to provide accurate answers to questions based on the content of the uploaded video.
 
 ### Features
 
@@ -19,12 +16,7 @@ LLM app with RAG to chat with YouTube Videos with DeepSeek's deepseek-chat, mem0
 
 ### How to get Started?
 
-1. Clone the GitHub repository
 
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd awesome-llm-apps/chat_with_X_tutorials/chat_with_youtube_videos
-```
 2. Install the required dependencies:
 
 ```bash
